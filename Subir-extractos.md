@@ -1,4 +1,4 @@
-## ¿Desde qué fecha debo subir extractos a Recaudo?
+## ¿Desde qué fecha debo subir extractos?
 Ahora podrás saber fácilmente la fecha desde la cual descargar los extractos del banco, para cargarlos en el aplicativo de Recaudo.
 
 Para ello ingresa a **Extractos**, allí verás relacionados todos los extractos que has cargado en el colegio.
