@@ -1,9 +1,9 @@
 ## ¿Desde qué fecha debo subir extractos a Recaudo?
 Ahora podrás saber fácilmente la fecha desde la cual descargar los extractos del banco, para cargarlos en el aplicativo de Recaudo.
 
-Para ello ingresa a **Extractos** de la sección General del menú principal, allí verás relacionados todos los extractos que has cargado en el colegio.
+Para ello ingresa a **Extractos**, allí verás relacionados todos los extractos que has cargado en el colegio.
 
-![extractosIngresar](https://user-images.githubusercontent.com/54595409/70074462-bc98e280-15c8-11ea-8000-db30cbaf5525.png)
+![image](https://user-images.githubusercontent.com/54595409/70076540-fc61c900-15cc-11ea-8b88-518948e7cc4f.png)
 
 Ingresa a **Calendario**, para ver los días en los que se han realizado movimientos.
 - Los días que tengan ![image](https://user-images.githubusercontent.com/54595409/70075167-341b4180-15ca-11ea-820f-074ea881d412.png), corresponden a movimientos realizados en horario normal.
